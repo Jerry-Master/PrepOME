@@ -194,8 +194,17 @@ const CalendarPage: React.FC = () => {
       title: 'Sesión de preparación: Álgebra III',
       description: 'Ecuaciones funcionales.',
       location: facultadCiencias,
-      important: true,
-      speaker: 'Pedro Saavedra Ortiz'
+      important: false,
+      speaker: 'Pedro Saavedra Ortiz',
+      links: [{
+        url: 'material/Preparacion_Granada_2026_11_28.pdf',
+        description: 'Problemas de la sesión (PDF)',
+        external: true
+      }, {
+        url: 'material/Ecuaciones-funcionales-Vademecum.pdf',
+        description: 'Vademécum de ecuaciones funcionales (PDF)',
+        external: true
+      }]
     },
     {
       date: '12 diciembre 2026',
