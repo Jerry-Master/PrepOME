@@ -211,8 +211,13 @@ const CalendarPage: React.FC = () => {
       title: 'Sesión de preparación: Resolución de problemas variados',
       description: 'Resolución de problemas variados combinando los temas vistos hasta el momento.',
       location: facultadCiencias,
-      important: true,
-      speaker: 'Víctor Manuel Ortiz Sotomayor'
+      important: false,
+      speaker: 'Víctor Manuel Ortiz Sotomayor',
+      links: [{
+        url: 'material/Preparacion_Granada_2026_12_12.pdf',
+        description: 'Problemas de la sesión (PDF)',
+        external: true
+      }]
     },
     {
       date: '19 diciembre 2026',

@@ -109,6 +109,12 @@ const MaterialPage: React.FC = () => {
   // Cada carpeta agrupa materiales. Las carpetas vacías no se muestran.
   const sessions2026: TrainingItem[] = [
     {
+      title: "Sesión 12 diciembre 2026: Resolución de problemas variados",
+      description: "Problemas variados combinando los temas vistos hasta el momento.",
+      type: "file" as const,
+      viewLink: "material/Preparacion_Granada_2026_12_12.pdf"
+    },
+    {
       title: "Sesión 28 noviembre 2026: Álgebra III",
       description: "Ecuaciones funcionales.",
       type: "file" as const,
