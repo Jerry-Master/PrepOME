@@ -231,7 +231,7 @@ const CalendarPage: React.FC = () => {
       date: '9 enero 2027',
       title: 'Simulacro de la fase local',
       description: 'Examen de práctica.',
-      location: facultadCiencias,
+      location: imag,
       important: true
     },
     {
