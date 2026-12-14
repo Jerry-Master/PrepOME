@@ -223,7 +223,7 @@ const CalendarPage: React.FC = () => {
       date: '19 diciembre 2026',
       title: 'Sesión de preparación: Teoría de Números II',
       description: 'Residuos cuadráticos y "Lifting The Exponent lemma".',
-      location: imag,
+      location: facultadCiencias,
       important: true,
       speaker: 'Jose Pérez Cano'
     },
